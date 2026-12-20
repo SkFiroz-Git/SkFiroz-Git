@@ -17,13 +17,19 @@
 
 ## Featured projects
 
-### [College Library Management System](https://github.com/SkFiroz-Git/college-library-management)
+### 🛡️ ### [PhishLab](https://github.com/SkFiroz-Git/PhishLab)
+
+A cybersecurity lab that demonstrates how deceptive login pages can expose credentials in a controlled environment.
+
+`Python` `HTML`
+
+### 📚 ### [College Library Management System](https://github.com/SkFiroz-Git/college-library-management)
 
 Students can search the catalogue. Librarians can issue books, record returns and spot overdue loans. The system updates copy counts as books move in and out.
 
 `Java` `Spring Boot` `MySQL` `JavaScript` &nbsp; [Architecture guide](https://github.com/SkFiroz-Git/college-library-management/blob/main/ARCHITECTURE.md)
 
-### [Code to Flowchart](https://github.com/SkFiroz-Git/code-to-flowchart)
+### 🔀 ### [Code to Flowchart](https://github.com/SkFiroz-Git/code-to-flowchart)
 
 A desktop prototype for tracing Python code visually. It reads the syntax tree and maps decisions and loops to a flowchart.
 
