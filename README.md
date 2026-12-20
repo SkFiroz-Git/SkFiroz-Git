@@ -23,6 +23,9 @@ A cybersecurity lab that demonstrates how deceptive login pages can expose crede
 
 `Python` `HTML`
 
+### 🔀 [FlowLine](https://github.com/SkFiroz-Git/FlowLine)
+An interactive Python visualizer that transforms source code into dynamic flowcharts with live previews, step-by-step walkthroughs, and multi-format exports.
+
 ### 📚 [College Library Management System](https://github.com/SkFiroz-Git/college-library-management)
 
 Students can search the catalogue. Librarians can issue books, record returns and spot overdue loans. The system updates copy counts as books move in and out.
