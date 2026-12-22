@@ -1,0 +1,56 @@
+name: Refresh profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - "scripts/profile.py"
+  workflow_dispatch:
+  schedule:
+    - cron: "17 1,13 * * *"  # 06:47 and 18:47 IST
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the profile source
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+
+      - name: Draw the activity cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/profile.py "$RUNNER_TEMP/cards"
+
+      - name: Publish the generated SVGs
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=profile-assets
+          remote_ref=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [[ -n "$remote_ref" ]]; then
+            git fetch --no-tags --depth=1 origin "refs/heads/$branch"
+            git switch -c "$branch" FETCH_HEAD
+          else
+            git switch --orphan "$branch"
+          fi
+          cp "$RUNNER_TEMP/cards/"{stats,snake,details}.svg .
+          git add -- stats.svg snake.svg details.svg
+          if git diff --cached --quiet; then
+            echo "The profile is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution artwork"
+          git push origin "HEAD:refs/heads/$branch"
