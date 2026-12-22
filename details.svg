@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="139"
+viewBox="0 0 1080 139" role="img"><title>Commits 16. Pull requests 3. Issues 1. Public repos 5. Stars 4</title>
+<style>
+text{font-family:'Segoe UI',Arial,'Liberation Sans',sans-serif;font-variant-numeric:tabular-nums}
+@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@keyframes trace{from{stroke-dashoffset:435}to{stroke-dashoffset:0}}
+@keyframes burn{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(.93,1.09) rotate(4deg)}}
+@keyframes breathe{0%,100%{opacity:.14}50%{opacity:.38}}
+@media (prefers-reduced-motion:no-preference){
+ .ring{stroke-dasharray:435;animation:trace 1.35s ease-out both}
+ .flame{animation:burn 2s ease-in-out infinite;transform-origin:540px 65px}
+ .aura{animation:breathe 3s ease-in-out infinite}
+ .values{animation:arrive .72s ease-out both}
+}
+</style>
+<defs>
+  <linearGradient id="background" x2="1" y2=".5">
+    <stop stop-color="#191b2a"/><stop offset=".48" stop-color="#202235"/><stop offset="1" stop-color="#191b2a"/>
+  </linearGradient>
+  <linearGradient id="hot" x2=".3" y2="1">
+    <stop stop-color="#ff8aab"/><stop offset=".62" stop-color="#ff6598"/><stop offset="1" stop-color="#c681ff"/>
+  </linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ff6091" stop-opacity=".42"/><stop offset="1" stop-color="#ff6091" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1078" height="137" rx="22" fill="url(#background)" stroke="#404357" stroke-width="2"/>
+<g class="values"><text text-anchor="middle" x="108" y="63" font-size="39" font-weight="700" fill="#ff729c">16</text><text text-anchor="middle" x="108" y="103" font-size="22" font-weight="500" fill="#d1d6e7">Commits</text><text text-anchor="middle" x="324" y="63" font-size="39" font-weight="700" fill="#75e1ff">3</text><text text-anchor="middle" x="324" y="103" font-size="22" font-weight="500" fill="#d1d6e7">Pull requests</text><text text-anchor="middle" x="540" y="63" font-size="39" font-weight="700" fill="#ff729c">1</text><text text-anchor="middle" x="540" y="103" font-size="22" font-weight="500" fill="#d1d6e7">Issues</text><text text-anchor="middle" x="756" y="63" font-size="39" font-weight="700" fill="#75e1ff">5</text><text text-anchor="middle" x="756" y="103" font-size="22" font-weight="500" fill="#d1d6e7">Public repos</text><text text-anchor="middle" x="972" y="63" font-size="39" font-weight="700" fill="#ff729c">4</text><text text-anchor="middle" x="972" y="103" font-size="22" font-weight="500" fill="#d1d6e7">Stars</text></g>
+</svg>
